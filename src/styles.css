@@ -1,0 +1,9 @@
+/* Intentionally minimal: visual styling is handled via Material UI (sx + theme).
+   CssBaseline already applies common resets, but keeping this file avoids import errors
+   if a starter template referenced it previously. */
+
+html,
+body,
+#root {
+	height: 100%;
+}
